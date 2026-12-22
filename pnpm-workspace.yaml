@@ -3,13 +3,12 @@ packages:
   - "playground-v5"
 
 allowBuilds:
-  '@parcel/watcher': false
   esbuild: false
   unrs-resolver: false
 
 minimumReleaseAgeExclude:
-  - '@nuxt/*'
-  - nuxt-nightly
+  - env-runner@0.3.13
+  - nitro@3.0.261221-rc
 
 overrides:
   "nuxt@4>@nuxt/schema": "4.7.1"
